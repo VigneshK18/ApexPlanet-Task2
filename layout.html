@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Layout Selector</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Responsive Layout Selector</h1>
+    <nav>
+      <a href="index.html">Home</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="layout-controls">
+      <label for="layoutSelect"><strong>Choose Layout:</strong></label>
+      <select id="layoutSelect" onchange="changeLayout()">
+        <option value="grid2">Grid - 2 Columns</option>
+        <option value="grid3">Grid - 3 Columns</option>
+        <option value="flexRow">Flex - Row</option>
+        <option value="flexColumn">Flex - Column</option>
+      </select>
+    </div>
+
+    <div id="layoutContainer" class="grid2">
+      <section>Box 1</section>
+      <section>Box 2</section>
+      <section>Box 3</section>
+      <section>Box 4</section>
+    </div>
+  </main>
+</body>
+</html>
